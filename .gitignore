@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# Datasets
+data/raw/*
+data/processed/*
+
+# Trained models
+models/*.keras
+models/*.h5
+models/*.pkl
+
+# Logs
+*.log
