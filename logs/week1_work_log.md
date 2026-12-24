@@ -38,3 +38,41 @@ and neural network operations.
 
 ### Status
 Completed
+
+## W1D2 — Pandas and Data Manipulation
+
+### Tasks Completed
+- Loaded the Indian Census 2011 dataset using Pandas.
+- Explored dataset dimensions, column names and data types.
+- Created a derived Literacy_Percentage feature.
+- Practised filtering, sorting and selecting data.
+- Performed grouping and aggregation using groupby().
+- Practised merging datasets and creating pivot tables.
+- Exported processed data to CSV and Parquet formats.
+- Verified data integrity after reloading the exported files.
+
+### Dataset Used
+Indian Census 2011 dataset.
+
+### Key Learning Outcomes
+- Understanding DataFrames and Series.
+- Performing data cleaning and feature engineering.
+- Aggregating and summarising data.
+- Understanding the differences between merge, join and concat.
+- Comparing CSV and Parquet storage formats.
+
+### CIA Interaction
+
+**Question:**
+What is the difference between merge(), join() and concat() in Pandas?
+
+**Insight:**
+Merge combines datasets using matching keys, join primarily combines datasets using their indexes, and concat combines DataFrames along rows or columns. These operations are important for preparing structured datasets for machine learning.
+
+### Deliverable
+- notebooks/week1/W1D2_pandas.ipynb
+
+### Status
+Completed
+
+
