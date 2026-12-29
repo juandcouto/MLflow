@@ -76,3 +76,11 @@ Merge combines datasets using matching keys, join primarily combines datasets us
 Completed
 
 
+
+## W2D2 — Data Cleaning
+
+- Kept the raw wine quality dataset unchanged.
+- Removed 937 exact duplicate rows from a working copy, reducing the dataset from 4,898 to 3,961 rows.
+- Confirmed the cleaned dataset has no missing values.
+- Used deduplication to prevent identical rows from appearing in both training and test sets. The original data does not establish whether the repeats were recording errors.
+- Tracked the cleaned CSV with DVC and pushed it to the remote.
